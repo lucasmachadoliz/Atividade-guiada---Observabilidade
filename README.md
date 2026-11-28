@@ -21,3 +21,6 @@ Prometheus
 Grafana
 Loguru
 Docker Compose
+
+
+Painéis: https://few-rose-q0ppcbgy.edgeone.dev/
